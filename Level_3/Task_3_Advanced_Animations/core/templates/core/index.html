@@ -1,0 +1,60 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Immersive GSAP Experience</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Montserrat:wght@300;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'core/css/animation.css' %}">
+</head>
+
+<body>
+    <div class="wrapper">
+        <section class="hero">
+            <h1 class="hero-title">
+                <span>E</span><span>x</span><span>p</span><span>e</span><span>r</span><span>i</span><span>e</span><span>n</span><span>c</span><span>e</span>
+                <br>
+                <span>S</span><span>m</span><span>o</span><span>o</span><span>t</span><span>h</span><span>n</span><span>e</span><span>s</span><span>s</span>
+            </h1>
+            <p class="hero-sub">Scroll to verify advanced animation physics.</p>
+            <div class="scroll-indicator">↓</div>
+        </section>
+
+        <section class="panel red pinned-section">
+            <div class="content-wrapper" style="display: flex; align-items: center; gap: 100px;">
+                <div class="text-block">
+                    <h1>Pin & Scale</h1>
+                    <p>Elements stay pinned while performing complex transformations.</p>
+                </div>
+                <div class="box growing-box"></div>
+            </div>
+        </section>
+
+        <section class="panel blue horizontal-section">
+            <div class="horizontal-wrapper"
+                style="width: 300%; display: flex; height: 100vh; align-items: center; padding-left: 100px;">
+                <div class="card-container">
+                    <div class="card">1</div>
+                    <div class="card">2</div>
+                    <div class="card">3</div>
+                    <div class="card">4</div>
+                    <div class="card">5</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="footer">
+            <h1>Fin.</h1>
+        </section>
+    </div>
+
+    <script src="{% static 'core/js/animation.js' %}"></script>
+</body>
+
+</html>

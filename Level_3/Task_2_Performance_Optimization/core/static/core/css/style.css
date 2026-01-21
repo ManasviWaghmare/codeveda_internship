@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+}
+
+.hero {
+    background: #2c3e50;
+    color: #fff;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.hero h1 {
+    margin: 0 0 1rem 0;
+}
+
+.spacer {
+    height: 100vh;
+    background: #ecf0f1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7f8c8d;
+    font-size: 1.5rem;
+}
+
+.gallery {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.gallery-img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+    background-color: #bdc3c7;
+    /* Placeholder color */
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Class added by JS when image loads */
+.gallery-img.loaded {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Performance Overlay */
+.perf-overlay {
+    background: rgba(0, 0, 0, 0.85);
+    color: #00ff88;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    font-family: 'Courier New', monospace;
+    border: 1px solid #00ff88;
+}
+
+.perf-overlay h3 {
+    margin-top: 0;
+    color: white;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+.metric-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.value {
+    font-weight: bold;
+}
+
+.value.good {
+    color: #00ff88;
+}
+
+.value.needs-improvement {
+    color: #f1c40f;
+}
+
+.value.poor {
+    color: #ff4d4d;
+}
+
+.value.pending {
+    color: #aaa;
+}

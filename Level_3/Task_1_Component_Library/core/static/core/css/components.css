@@ -1,0 +1,137 @@
+/* Base Variables */
+:root {
+    --cv-primary: #3b82f6;
+    --cv-primary-hover: #2563eb;
+    --cv-secondary: #6b7280;
+    --cv-danger: #ef4444;
+    --cv-radius: 6px;
+}
+
+/* Button Component */
+.cv-btn {
+    padding: 0.5rem 1rem;
+    border-radius: var(--cv-radius);
+    border: 1px solid transparent;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 0.95rem;
+}
+
+.cv-btn:focus {
+    outline: 2px solid var(--cv-primary);
+    outline-offset: 2px;
+}
+
+.cv-btn-sm {
+    padding: 0.25rem 0.75rem;
+    font-size: 0.85rem;
+}
+
+.cv-btn-primary {
+    background: var(--cv-primary);
+    color: white;
+}
+
+.cv-btn-primary:hover {
+    background: var(--cv-primary-hover);
+}
+
+.cv-btn-secondary {
+    background: var(--cv-secondary);
+    color: white;
+}
+
+.cv-btn-secondary:hover {
+    background: #4b5563;
+}
+
+.cv-btn-outline {
+    background: transparent;
+    border-color: var(--cv-primary);
+    color: var(--cv-primary);
+}
+
+.cv-btn-outline:hover {
+    background: #eff6ff;
+}
+
+.cv-btn-danger {
+    background: var(--cv-danger);
+    color: white;
+}
+
+.cv-btn-danger:hover {
+    background: #dc2626;
+}
+
+
+/* Input With Floating Label */
+.cv-input-group {
+    position: relative;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    width: 300px;
+}
+
+.cv-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5da;
+    border-radius: var(--cv-radius);
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.cv-input:focus {
+    border-color: var(--cv-primary);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.cv-label {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    color: #6b7280;
+    transition: all 0.2s;
+    pointer-events: none;
+    background: white;
+    padding: 0 4px;
+}
+
+/* Floating label logic: input must have placeholder=" " */
+.cv-input:focus~.cv-label,
+.cv-input:not(:placeholder-shown)~.cv-label {
+    top: -10px;
+    font-size: 0.8rem;
+    color: var(--cv-primary);
+}
+
+
+/* Card Component */
+.cv-card {
+    border: 1px solid #e5e7eb;
+    border-radius: var(--cv-radius);
+    overflow: hidden;
+    max-width: 350px;
+    background: white;
+}
+
+.cv-card-header {
+    background: #f9fafb;
+    padding: 1rem;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.cv-card-body {
+    padding: 1rem;
+    color: #4b5563;
+}
+
+.cv-card-footer {
+    padding: 1rem;
+    border-top: 1px solid #e5e7eb;
+    background: #f9fafb;
+    text-align: right;
+}

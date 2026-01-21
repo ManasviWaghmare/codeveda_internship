@@ -1,0 +1,103 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codveda Design System</title>
+    <link rel="stylesheet" href="{% static 'core/css/components.css' %}">
+    <style>
+        body {
+            font-family: system-ui;
+            padding: 2rem;
+            background: #f9fafb;
+        }
+
+        .component-section {
+            margin-bottom: 3rem;
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .preview {
+            padding: 20px;
+            border: 1px dashed #ccc;
+            border-radius: 4px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        code {
+            display: block;
+            background: #2d2d2d;
+            color: #fff;
+            padding: 10px;
+            border-radius: 4px;
+            margin-top: 10px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Codveda Custom Component Library</h1>
+    <p>A collection of correct, accessible, and reusable components.</p>
+
+    <div class="component-section">
+        <h2>Buttons</h2>
+        <div class="preview">
+            <button class="cv-btn cv-btn-primary">Primary Action</button>
+            <button class="cv-btn cv-btn-secondary">Secondary Action</button>
+            <button class="cv-btn cv-btn-outline">Outline Button</button>
+            <button class="cv-btn cv-btn-danger">Danger Zone</button>
+        </div>
+        <code>
+&lt;button class="cv-btn cv-btn-primary"&gt;Primary Action&lt;/button&gt;
+        </code>
+    </div>
+
+    <div class="component-section">
+        <h2>Input Fields (Floating Label)</h2>
+        <div class="preview">
+            <div class="cv-input-group">
+                <input type="text" id="inp1" class="cv-input" placeholder=" " required>
+                <label for="inp1" class="cv-label">Username</label>
+            </div>
+        </div>
+        <code>
+&lt;div class="cv-input-group"&gt;
+    &lt;input type="text" id="inp1" class="cv-input" placeholder=" " required&gt;
+    &lt;label for="inp1" class="cv-label"&gt;Username&lt;/label&gt;
+&lt;/div&gt;
+        </code>
+    </div>
+
+    <div class="component-section">
+        <h2>Cards</h2>
+        <div class="preview">
+            <div class="cv-card">
+                <div class="cv-card-header">Card Title</div>
+                <div class="cv-card-body">
+                    This is a reusable card component with a header, body, and footer.
+                </div>
+                <div class="cv-card-footer">
+                    <button class="cv-btn cv-btn-sm cv-btn-primary">Go somewhere</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

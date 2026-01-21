@@ -1,0 +1,62 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance Optimization Demo</title>
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="{% static 'core/css/style.css' %}" as="style">
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+    <meta name="description" content="Demo of performance optimization techniques like lazy loading and preloading.">
+</head>
+
+<body>
+    <header class="hero">
+        <!-- Optimized Image (example syntax for WebP fallback) -->
+        <!-- In a real scenario, use <picture> tag -->
+        <div class="hero-content">
+            <h1>Optimized Web Performance</h1>
+            <p>This page demonstrates lazy loading and efficient resource usage.</p>
+        </div>
+    </header>
+
+    <main class="gallery">
+        <!-- Visual Performance Dashboard -->
+        <div id="perf-overlay" class="perf-overlay">
+            <h3>Real-Time Peformance Metrics</h3>
+            <div class="metric-row">
+                <span class="label">LCP (Largest Contentful Paint):</span>
+                <span id="lcp-display" class="value pending">Waiting...</span>
+            </div>
+            <div class="metric-row">
+                <span class="label">FCP (First Contentful Paint):</span>
+                <span id="fcp-display" class="value pending">Waiting...</span>
+            </div>
+            <div class="metric-row">
+                <span class="label">Load Time:</span>
+                <span id="load-display" class="value pending">Waiting...</span>
+            </div>
+        </div>
+
+        <!-- Native Lazy Loading -->
+        <img src="https://via.placeholder.com/800x400/357abd/ffffff?text=Image+1" loading="eager"
+            alt="Eager Loaded Hero Image" class="gallery-img">
+
+        <p>Scroll down to trigger lazy loading...</p>
+        <div class="spacer"></div>
+
+        <img src="https://via.placeholder.com/800x400/e74c3c/ffffff?text=Image+2" loading="lazy" width="800"
+            height="400" alt="Lazy Loaded 2" class="gallery-img">
+        <img src="https://via.placeholder.com/800x400/2ecc71/ffffff?text=Image+3" loading="lazy" width="800"
+            height="400" alt="Lazy Loaded 3" class="gallery-img">
+        <img src="https://via.placeholder.com/800x400/f1c40f/ffffff?text=Image+4" loading="lazy" width="800"
+            height="400" alt="Lazy Loaded 4" class="gallery-img">
+    </main>
+
+    <!-- Defer non-critical JS -->
+    <script defer src="{% static 'core/js/script.js' %}"></script>
+</body>
+
+</html>
